@@ -1,145 +1,153 @@
-# Hi, I'm Mostafizur Rahman 👋
+<div align="center">
 
-**B.Tech in Computer Science & Engineering (Data Science Honours)**\
-Backend Developer \| Machine Learning & Deep Learning \| API Development
+# Hey there, I'm Mostafizur Rahman 👋
 
-I'm a software developer and engineering graduate interested in building
-practical technology solutions. My work and research have focused on
-backend development, computer vision, deep learning, and real-time
-semantic segmentation for traffic-scene understanding.
+### Backend Developer · Computer Vision & Deep Learning · Data Science
 
--   🌐 **Website:** [mostafizur.site](https://mostafizur.site)
--   💼 **LinkedIn:**
-    [mostafizur786](https://www.linkedin.com/in/mostafizur786/)
--   🐙 **GitHub:** [mostafizur78600](https://github.com/mostafizur78600)
--   ✉️ **Email:** <dev.mostafizur.786@gmail.com>
--   📍 **Location:** Guwahati, Assam, India
--   🔬 **ORCID:**
-    [0009-0002-7994-6028](https://orcid.org/0009-0002-7994-6028)
+I build practical software and explore how AI can solve real-world problems.
 
-## About Me
+[![Portfolio](https://img.shields.io/badge/Portfolio-mostafizur.site-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mostafizur.site)
+[![GitHub](https://img.shields.io/badge/GitHub-mostafizur78600-181717?style=for-the-badge&logo=github)](https://github.com/mostafizur78600)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mostafizur786-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mostafizur786/)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev.mostafizur.786@gmail.com)
 
--   Graduated in Computer Science & Engineering (Data Science Honours)
-    from Assam Don Bosco University.
--   Worked as a Backend Developer at Subroutes.com.
--   Interested in backend engineering, data engineering, computer
-    vision, and applied AI.
--   Published research on real-time semantic segmentation and
-    traffic-scene understanding.
--   Former Chairperson of the IEEE Student Branch at Assam Don Bosco
-    University.
+![Profile Views](https://komarev.com/ghpvc/?username=mostafizur78600&style=flat-square&color=7c3aed)
 
-## Technical Skills
+</div>
 
-**Programming and development** - Python, SQL, C, Java, Node.js -
-Backend and API development - Web development - Database systems and
-computer networks - Git and GitHub
+---
 
-**Machine Learning and AI** - Machine Learning and Deep Learning -
-Computer Vision - Real-time Semantic Segmentation - YOLO, BiSeNet,
-BiSeNetV2, Fast-SCNN, ENet, and U-Net
+## 👨‍💻 About Me
 
-**Cloud and infrastructure** - AWS: S3, IAM, EC2, VPC, and Security
-Groups - Virtual Machines - Open-source technologies
+- 🎓 Computer Science & Engineering graduate, **Data Science Honours**, from Assam Don Bosco University.
+- 💼 Former **Backend Developer at Subroutes.com**.
+- 🧠 Interested in backend engineering, APIs, computer vision, machine learning, and deep learning.
+- 📚 Published research on real-time semantic segmentation and traffic-scene understanding.
+- 🤝 Former Chairperson of the **IEEE Student Branch, Assam Don Bosco University**.
+- 📍 Based in Guwahati, Assam, India.
 
-## Experience
+> I enjoy learning, solving challenging problems, and turning ideas into useful technology.
 
-### Backend Developer \| Subroutes.com
+## 🛠️ Tech Stack
 
-**July 2025 -- June 2026** - Worked as a full-time Backend Developer in
-a hybrid role based in Guwahati.
+### Languages & Backend
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+</p>
 
-### Backend Developer Intern \| Subroutes.com
+### AI, Machine Learning & Computer Vision
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/Computer_Vision-222222?style=for-the-badge" alt="Computer Vision"/>
+  <img src="https://img.shields.io/badge/Deep_Learning-8A2BE2?style=for-the-badge" alt="Deep Learning"/>
+</p>
 
-**December 2024 -- June 2025** - Worked on backend development in a
-hybrid role based in Guwahati.
+### Cloud, Tools & Platforms
+<p>
+  <img src="https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="AWS S3"/>
+  <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" alt="AWS EC2"/>
+  <img src="https://img.shields.io/badge/IAM-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS IAM"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</p>
 
-### Intern \| Assam Power Distribution Company Limited (APDCL)
+## 🚀 Featured Projects & Research
 
-**July 2023** - Developed an internal grievance management system using
-Django and Angular. - Implemented grievance distribution based on staff
-availability and domain expertise. - Designed role-based dashboards and
-automated complaint assignment.
+### 1. Real-Time Semantic Segmentation for Traffic Scene Understanding
+**Journal of Real-Time Image Processing · Springer · 2026**
 
-## Selected Projects and Research
+A comparative study of real-time segmentation architectures for structured and unstructured traffic environments.
 
-### Benchmarking Real-Time Semantic Segmentation Models for Traffic Scene Understanding
+- Benchmarked **BiSeNet, BiSeNetV2, Fast-SCNN, ENet, and U-Net**.
+- Compared segmentation accuracy (mIoU), inference speed (FPS), and computational complexity.
+- Focused on the challenges of unstructured traffic environments.
 
-**May 2025 -- April 2026** - Conducted a comparative study of real-time
-semantic segmentation architectures for structured and unstructured
-traffic environments. - Benchmarked BiSeNet, BiSeNetV2, Fast-SCNN, ENet,
-and U-Net. - Evaluated models using mean Intersection over Union (mIoU),
-inference speed (FPS), and computational complexity. - Published in the
-*Journal of Real-Time Image Processing* (Springer). - **Paper:**
-<https://doi.org/10.1007/s11554-026-01928-7>
+📄 [Read the paper](https://doi.org/10.1007/s11554-026-01928-7)
 
-### BiSeNet-CBAM: An Enhanced Framework for Real-Time Semantic Segmentation of Unstructured Scenes with Dual Loss Optimization
+### 2. BiSeNet-CBAM: Enhanced Semantic Segmentation
+**GCON 2025 · IEEE Xplore**
 
-**August 2024 -- May 2025** - Integrated the Convolutional Block
-Attention Module (CBAM) with BiSeNet for unstructured Indian traffic
-scenes. - Used a dual-loss strategy combining Cross-Entropy Loss and IoU
-Loss. - Applied data augmentation to improve model generalization. -
-Published in GCON 2025 and available on IEEE Xplore. - **Paper:**
-<https://doi.org/10.1109/gcon65540.2025.11173285>
+An enhanced framework for real-time semantic segmentation in unstructured scenes.
 
-### CrowdWatch AI
+- Integrated **CBAM** with BiSeNet to improve feature extraction.
+- Combined Cross-Entropy Loss and IoU Loss in a dual-loss optimization strategy.
+- Used data augmentation to improve model generalization.
 
-**August 2023 -- December 2023** - Developed an AI-based crowd
-monitoring and security system using YOLOv4-Tiny and person
-re-identification. - Built a dashboard for real-time crowd-density
-analysis and visitor tracking. - Research paper accepted at ICACIS 2024
-for publication in Springer CCIS.
+📄 [Read the paper](https://doi.org/10.1109/gcon65540.2025.11173285)
 
-### Grievance Management System \| APDCL
+### 3. CrowdWatch AI
+**Computer Vision · August–December 2023**
 
-**July 2023** - Built an internal grievance redressal system using
-Django and Angular. - Added automated grievance assignment and
-role-based dashboards to support complaint handling.
+An AI-based crowd monitoring and security project.
 
-## Education
+- Used **YOLOv4-Tiny** and person re-identification.
+- Developed a dashboard for crowd-density analysis and visitor tracking.
+- Related research was accepted at **ICACIS 2024** for publication in Springer CCIS.
 
-**B.Tech, Computer Science & Engineering (Data Science Honours)**\
-Assam Don Bosco University, Guwahati, Assam\
-Graduated: 2025 \| CGPA: 8.23
+### 4. Grievance Management System
+**APDCL · Django · Angular**
 
-**Class XII (CBSE)**\
-Jawahar Navodaya Vidyalaya, Rangia, Assam\
-2021 \| 82.6%
+- Developed an internal grievance redressal system.
+- Implemented automated grievance assignment based on staff availability and domain expertise.
+- Built role-based dashboards to support complaint handling.
 
-**Class X (CBSE)**\
-Jawahar Navodaya Vidyalaya, Rangia, Assam\
-2021 \| 73%
+## 💼 Experience
 
-## Certifications
+| Role | Organisation | Period |
+|---|---|---|
+| Backend Developer | Subroutes.com | Jul 2025 – Jun 2026 |
+| Backend Developer Intern | Subroutes.com | Dec 2024 – Jun 2025 |
+| Intern | Assam Power Distribution Company Limited (APDCL) | Jul 2023 |
 
--   Salesforce Launchpad Program --- PwC Acceleration Center
-    (January--July 2024)
--   Google IT Automation with Python Professional Certificate ---
-    Google, Coursera (May--July 2024)
--   Google Cybersecurity Professional Certificate --- Google, Coursera
-    (February--July 2024)
--   CyberShikshaa for Educators --- Microsoft Philanthropies (February
-    2023)
--   Python for Data Science --- NPTEL, IIT Madras (July--August 2022)
+## 🎓 Education
 
-## Achievements and Leadership
+**B.Tech, Computer Science & Engineering (Data Science Honours)**  
+Assam Don Bosco University · 2025 · **CGPA: 8.23**
 
--   Winner, National Level Short Video Competition on NEP 2020, **"NEP
-    Ki Samajh"**, organised by the Ministry of Education (2023).
--   Third Prize, Coding Competition at Assam University (February 2022).
--   Chairperson, IEEE Student Branch, Assam Don Bosco University (July
-    2024 -- June 2025).
+**Class XII (CBSE)** · Jawahar Navodaya Vidyalaya, Rangia · 82.6%
 
-## Languages
+**Class X (CBSE)** · Jawahar Navodaya Vidyalaya, Rangia · 73%
 
--   English
--   Hindi
--   Assamese
--   Bengali
+## 🏆 Achievements & Leadership
 
-------------------------------------------------------------------------
+- 🥇 Winner, National Level Short Video Competition on NEP 2020, **“NEP Ki Samajh”**, Ministry of Education (2023).
+- 🥉 Third Prize, Coding Competition at Assam University (February 2022).
+- 🎖️ Chairperson, IEEE Student Branch, Assam Don Bosco University (July 2024 – June 2025).
 
-*I enjoy learning, solving real-world problems, and building useful
-technology. Feel free to connect or collaborate.*
+## 📜 Certifications
 
-**Visit my website:** [mostafizur.site](https://mostafizur.site)
+- Salesforce Launchpad Program — PwC Acceleration Center
+- Google IT Automation with Python Professional Certificate
+- Google Cybersecurity Professional Certificate
+- CyberShikshaa for Educators — Microsoft Philanthropies
+- Python for Data Science — NPTEL, IIT Madras
+
+## 🌐 Find Me Around the Web
+
+<p align="left">
+  <a href="https://mostafizur.site">Portfolio</a> ·
+  <a href="https://github.com/mostafizur78600">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/mostafizur786/">LinkedIn</a> ·
+  <a href="https://orcid.org/0009-0002-7994-6028">ORCID</a> ·
+  <a href="mailto:dev.mostafizur.786@gmail.com">Email</a>
+</p>
+
+**ORCID:** `0009-0002-7994-6028`
+
+---
+
+<div align="center">
+
+### Thanks for visiting! ⭐
+
+*Always learning. Always building.*
+
+**[mostafizur.site](https://mostafizur.site)**
+
+</div>
